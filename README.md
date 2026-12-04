@@ -8,7 +8,8 @@ The project focuses on validating essential e-commerce workflows, including logi
 
 - **Automation Tool:** Cypress
 - **Programming Language:** JavaScript
-- **Testing Framework:** Cypress
+- **Runtime Environment:** Node.js
+- **Reporting Tool:** Mochawesome
 - **IDE:** Visual Studio Code
 - **Application Under Test:** SauceDemo
 
@@ -48,6 +49,10 @@ qa-cypress-project/
 ├── cypress/
 │   ├── e2e/
 │   ├── fixtures/
+│   ├── reports/
+│   │   └── mochawesome/
+│   │       └── index.html
+│   ├── screenshots/
 │   └── support/
 │
 ├── cypress.config.js
@@ -91,9 +96,33 @@ npx cypress open
 npx cypress run
 ```
 
+## Test Reports
+
+This project uses **Mochawesome** to generate interactive HTML reports for Cypress test execution.
+
+The report includes:
+
+- Total number of test cases executed.
+- Passed and failed test cases.
+- Test execution duration.
+- Detailed test results for individual test cases.
+
+### View Test Report
+
+A sample Mochawesome HTML report is included in:
+
+`cypress/reports/mochawesome/index.html`
+
+To view the report:
+
+1. Open the repository on GitHub.
+2. Navigate to `cypress/reports/mochawesome/index.html`.
+3. Download the HTML file.
+4. Open `index.html` in your browser to view the test execution results.
+
 ## Application Under Test
 
-Website: https://www.saucedemo.com/
+**Website:** https://www.saucedemo.com/
 
 SauceDemo is a demo e-commerce application used for practicing software testing and automation.
 
