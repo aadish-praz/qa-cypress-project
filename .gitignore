@@ -4,7 +4,13 @@ node_modules/
 # Cypress-generated output
 /cypress/videos/
 /cypress/screenshots/
-/cypress/reports/
+
+
+# Ignore generated reports except the final HTML report
+/cypress/reports/*
+!/cypress/reports/mochawesome/
+/cypress/reports/mochawesome/*
+!/cypress/reports/mochawesome/index.html
 
 # Local environment and secrets
 .env
